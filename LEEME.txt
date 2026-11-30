@@ -1,0 +1,17 @@
+MANUEL SOLUCIONES - PRIMERA VERSION PWA
+
+Contenido:
+- index.html: pantalla principal y formulario inicial
+- styles.css: diseño adaptable a celulares y computadoras
+- app.js: búsqueda de servicios y envío de solicitud por WhatsApp
+- manifest.webmanifest y sw.js: base para instalación como PWA
+- icon.svg: icono inicial
+
+IMPORTANTE:
+Esta es una primera maqueta funcional de interfaz. El formulario prepara un mensaje de WhatsApp al número de contacto configurado (829-295-3932). Todavía NO hay cuentas reales, base de datos compartida, autenticación segura, perfiles persistentes, verificación de técnicos ni panel administrativo. Esas funciones requieren configurar un backend y controles de seguridad antes de operar públicamente.
+
+Para probar:
+1. Descomprime el ZIP.
+2. Sube los archivos de esta carpeta a la raíz de un repositorio de GitHub.
+3. Activa GitHub Pages en Settings > Pages > Deploy from a branch > main > /(root).
+4. Abre el enlace HTTPS publicado. La instalación PWA requiere HTTPS.
